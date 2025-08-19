@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>
+
+        Technic - Home
+    
+    </title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="java.js" defer></script>
+
+</head>
+
+<body class="Technic" style="font-family: 'Roboto';">
+   
+    <div class="top">
+        
+        <div class="gap1"></div>
+
+        <div class="col-1">
+                
+            <img src="Image/Technic.png" style="height: 100%; width: 25%;">
+
+            <h1>
+                
+                Your one location for all tech-related news
+
+            </h1>  
+            
+        </div>
+
+        <div class="col-2">
+
+            <img src="Image/Icon.png" id="icon" >
+            
+            <h1>
+
+                Sign In 
+
+            </h1>
+            
+        </div>
+
+    </div>
+
+    <div class="headline">
+
+        <div class="col-3"></div>
+        
+        <div class="col-3">
+
+            <div class="subheading">
+                <b>Science</b>
+            </div>
+
+            <h2 onclick="openLottery()" style="cursor: pointer;">
+                Voltage's Lottery Winners annouced!
+            </h2>
+        
+        </div>
+        
+        <div class="line1"></div>
+        
+        <div class="col-3">
+
+            <div class="subheading">
+                <b>Business</b>
+            </div>
+
+            <h2 onclick="openPress()" style="cursor: pointer;">
+                “When Will Voltage's CEOs <br> Address the Allegations?”
+            </h2>
+        
+        </div>
+
+        <div class="line1"></div>
+
+        <div class="col-3">
+
+            <div class="subheading">
+                <b>Politics</b>
+            </div>
+
+            <h2 onclick="openProtest()" style="cursor: pointer;">
+                The People Revolt Against Voltage
+            </h2>
+        
+        </div>
+
+        <div class="col-3"></div>
+
+    </div>
+
+    <div class="gap2"></div>
+
+    <div class="section">
+
+        <div class="col-3"></div>
+
+        <div class="col-4" onclick="toggle1()" style="cursor: pointer;">
+
+            <h1>Science</h1>
+
+        </div>
+
+        <div class="line2"></div>
+
+        <div class="col-4" onclick="toggle2()" style="cursor: pointer;">
+
+            <h1>Politics</h1>
+
+        </div>
+
+        <div class="line2"></div>
+
+        <div class="col-4" onclick="toggle3()" style="cursor: pointer; margin-right: 50px;">
+
+            <h1>Business</h1>
+
+        </div>
+
+        <div class="line2"></div>
+
+        <div class="col-4" onclick="toggle4()" style="cursor: pointer;">
+
+            <h1>Lifestyle</h1>
+
+        </div>
+
+        <div class="line2"></div>
+
+        <div class="col-4" onclick="toggle5()" style="cursor: pointer;">
+
+            <h1>Culture</h1>
+
+        </div>
+    
+    </div>
+
+    <div class="A">
+        
+        <div class="gap3"></div>
+
+        <div class="purple"></div>
+
+        <div class="light1"></div>
+
+        <div class="gap4"></div>
+
+        <div class="orange"></div>
+
+        <div class="light2"></div>
+
+        <div class="gap4"></div>
+
+        <div class="blue"></div>
+
+        <div class="light3"></div>
+
+        <div class="gap4"></div>
+
+        <div class="green"></div>
+
+        <div class="light4"></div>
+
+        <div class="gap4"></div>
+
+        <div class="yellow"></div>
+
+        <div class="gap4"></div>
+
+    </div>
+
+    <div class="line3"></div>
+
+    <div class="news">
+
+        <div class="col-5"></div>
+
+        <div class="line3"></div>
+
+        <div class="col-6" style="margin-left: 17px;">
+
+            <div class="subheading" id="news-heading">
+                <b> Voltage News</b>
+            </div>
+
+            <h1 id="news-title" onclick="openDNA()" style="cursor: pointer;">
+                
+                Voltage's new DNA-based nanobots, and how they work (for the simple man) 
+            
+            </h1>
+
+            <div class="divide"></div>
+
+            <p id="description">2 months ago</p>
+
+            <p id="description2">Voltage recently announced their new nanobots <br> made from your DNA and people are concerned <br> about the legitimacy and safety of this technology. </p>
+
+        </div>
+
+        <div>
+            
+            <img src="Image/clinic.png" id="news-image" style="height: 100%; width: 100%;">
+
+        </div>
+
+        <div class="line3"></div>
+
+        <img src="Image/DNA.png" style="height: 100%; width: 23%; cursor: pointer;" onclick="openVoltage()">
+
+    </div>
+
+    <div class="line3"></div>
+
+    <div class="banner1">
+
+        <div class="block9"></div>    
+
+        <div class="line3"></div>    
+
+        <img src="Image/UBanner.png" id="banner1" onclick="openUTech()" style="cursor: pointer;">
+
+        <div class="line3"></div>
+
+    </div>
+
+    <div class="line3"></div>
+
+    <div class="news">
+
+        <div class="col-5"></div>
+
+        <div class="line3"></div>
+
+        <div class="col-6" style="margin-left: 17px;">
+
+            <div class="subheading">
+                <b>Science</b>
+            </div>
+
+            <h1 onclick="openError()" style="cursor: pointer;">
+                
+                Should you switch <br> to Voltage? 
+            
+            </h1>
+
+            <div class="divide"></div>
+
+            <p id="description">1 months ago</p>
+
+            <p id="description">
+
+                A helpful guide on Voltage's history and projects <br>
+                that will help you choose Voltage as your <br>
+                primary nanobot supplier. 
+            </p>
+
+        </div>
+
+        <div style="margin-right: 10%;">
+            
+            <img src="Image/V01T.png" style="height: 100%; width: 100%;">
+
+        </div>
+
+        <div class="line3"></div>
+
+        <img src="Image/U-Tech.png" style="height: 100%; width: 24%; cursor: pointer;" onclick="openUtech()">
+
+    </div>
+
+    <div class="line3"></div>
+
+    <div class="support" style="background-color: rgb(7, 7, 122);">
+        
+        <div class="note1"></div>
+
+        <div class="support1">
+            
+            <img src="Image/sign-up.png" id="support1">
+            <img src="Image/10-yes.png" id="support2A">
+            <img src="Image/Custom-no.png" id="support3A" onclick="SwitchC()" style="cursor: pointer;">
+            <img src="Image/10-no.png" id="support2B" onclick="Switch10()" style="cursor: pointer;">
+            <img src="Image/Custom-yes.png" id="support3B">
+            <img src="Image/Continue.png" id="support4" onclick="Continue()" style="cursor: pointer;">
+
+        </div>
+
+    </div>
+
+    <div class="line3"></div>
+
+    <div class="news">
+
+        <img src="Image/milk.png" style="height: 100%; width: 20.3%;">
+
+        <div class="line3"></div>
+
+        <div class="col-6" style="margin-left: 17px;">
+
+            <div class="subheading">
+                <b>Politics</b>
+            </div>
+
+            <h1 onclick="openProtest()" style="cursor: pointer;">
+                
+                The People Revolt <br> Against Voltage
+            
+            </h1>
+
+            <div class="divide"></div>
+
+            <p id="description"> 5 days ago</p>
+
+            <p id="description">
+            
+                New information arises on the internet about <br> 
+                Voltage's latest product, V01T, and the people are <br>
+                mad at Voltage's audacity to release a faulty product.
+
+            </p>
+
+        </div>
+
+        <div>
+            
+            <img src="Image/Protest.jpeg" style="height: 100%; width: 100%;">
+
+        </div>
+
+        <div class="line3"></div>
+
+        <div class="col-7"></div>
+
+    </div>
+
+    <div class="line3"></div>
+
+    <div class="bottom">
+
+        <div class="block5">
+                
+            <img src="Image/Technic.png" style="width: 50%; height: 25%;">
+
+            <h2>
+
+            Original reporting and inclusive <br> analysis from Technic every day.
+            
+            </h2>
+
+        </div>
+
+        <div class="line3"></div>
+
+        <div class="block6">
+
+            <h3>
+            About us.
+            <br><br>
+            Information.
+            <br><br>
+            Help.
+            <br><br>
+            Privacy Policy.
+            <br><br>
+            Terms & Conditions.
+            <br><br>
+            Contact us. 
+            </h3>
+
+        </div>
+
+        <div class="line3"></div>
+
+    </div>
+
+    <p style="text-align: center;">
+        
+        ©2025 Technic News & Media Limited or its affliated companies. All rights reserved. (dcr)
+    
+    </p>
+
+</body>
+
+</html>
